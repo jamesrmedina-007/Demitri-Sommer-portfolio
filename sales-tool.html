@@ -43,7 +43,100 @@
 @media print{body.print-quote .quote-print-qr{display:flex;align-items:center;gap:12px;padding:7pt 0;break-inside:avoid;border-top:1px solid #aaa;margin-top:5pt}body.print-quote .quote-print-qr .quote-qr-code{width:140px;flex:0 0 140px}body.print-quote .quote-print-qr p{font-size:9pt}}
 
 body{background:#f6f4ee}.tool-shell{width:min(1200px,calc(100% - 32px));margin:0 auto;padding:30px 0 55px}.tool-top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}.tool-top h1{font:400 clamp(1.7rem,4vw,2.5rem)/1.15 var(--serif);margin:0}.tool-top a{font-weight:650;color:var(--navy);font-size:.85rem}.tool-shell .value-lab{margin-top:0}.tool-top p{font-size:.85rem;color:var(--muted);margin:8px 0 0}@media(max-width:650px){.tool-top{display:block}.tool-top a{display:inline-block;margin-top:12px}}@media print{body.print-quote .tool-shell{display:none!important}}
-</style></head><body><main class="tool-shell"><div class="tool-top"><div><h1>Household Sales Value Builder</h1><p>Consultative sales demonstration. Explore customer needs, compare costs and build a recommendation.</p></div><a href="index.html#value-lab">Return to portfolio</a></div><div class="value-lab reveal" id="value-lab">
+
+/* Responsive refinement: touch controls, readable narrow-screen comparisons and no forced zoom */
+@media screen and (max-width: 900px) {
+  .tool-shell,.customer-shell{min-width:0}
+  .lab-controls>div,.house-grid>*,.lab-results>*,.price-controls>*,.lab-mobile-summary>*,.quote-actions>*{min-width:0}
+  .value-lab select,.value-lab input:not([type=checkbox]),.customer-quote input[type=email]{font-size:16px;min-height:48px}
+  .value-lab input[readonly]{font-size:16px;min-height:44px}
+  .lab-mobile-summary input[readonly]{font-size:1.65rem}
+  .value-lab label,.customer-quote .quote-email-field label{font-size:.9rem;line-height:1.4}
+  .value-lab .checkprice{min-height:44px;padding-block:8px}
+  .value-lab .checkprice input{width:22px;height:22px}
+  .extra-services summary,.rate-guide summary,.package-chart summary,.lab-sources summary,.tc-text-details summary{min-height:44px;align-content:center;line-height:1.4}
+  .quote-button,.lab-reset{min-height:48px;font-size:.94rem;white-space:normal;overflow-wrap:anywhere}
+  .t-chart .tc-item strong,.rate-group dd{overflow-wrap:anywhere;white-space:normal}
+  .carrier-row strong,.tc-savings strong,.bill-bars strong{overflow-wrap:anywhere}
+  .lab-sources a,.quote-summary{overflow-wrap:anywhere}
+  .mobile-mix-summary{overflow-wrap:anywhere}
+  .quote-qr-copy .quote-button{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+}
+@media screen and (max-width: 700px) {
+  .tool-shell{width:calc(100% - 20px);padding:18px 0 32px}
+  .tool-top{margin:0 4px 16px}
+  .tool-top h1{font-size:clamp(1.75rem,6vw,2.25rem)}
+  .tool-top>a{display:inline-flex;align-items:center;min-height:44px;margin-top:5px}
+  .tool-shell .value-lab{padding:14px 12px}
+  .tool-shell .lab-head{margin-bottom:18px}
+  .tool-shell .lab-head h3{font-size:clamp(1.6rem,6vw,2.1rem)}
+  .lab-date{white-space:normal;font-size:.79rem}
+  .lab-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .lab-controls>div:first-child{grid-column:1/-1}
+  .lab-mobile-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lab-mobile-summary>div{padding:12px 10px}
+  .lab-mobile-summary>div:last-child{padding:14px}
+  .lab-mobile-summary strong,.lab-mobile-summary input[readonly]{font-size:1.5rem}
+  .lab-mobile-summary small{font-size:.8rem}
+  .carrier-row{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:.85rem}
+  .carrier-row>span{grid-column:1;grid-row:1;overflow-wrap:anywhere}
+  .carrier-row>strong{grid-column:2;grid-row:1;max-width:105px;text-align:right}
+  .carrier-row>.cc-track{grid-column:1/-1;grid-row:2;height:8px}
+  .carrier-chart{gap:14px}
+  .house-grid,.lab-results,.rate-grid{grid-template-columns:minmax(0,1fr)}
+  .house-card{padding:14px}
+  .extra-services,.rate-guide{padding:12px}
+  .extra-services .house-card{padding:12px}
+  .lab-results{padding:18px 14px;gap:16px}
+  .lab-results h4{font-size:1.65rem}
+  .net-savings>strong{font-size:2.55rem}
+  .t-chart-block{margin-top:20px}
+  .t-chart{font-size:.875rem;line-height:1.45}
+  .t-chart th,.t-chart td{padding:11px 9px}
+  .t-chart th{font-size:.9rem}
+  .t-chart .tc-category{font-size:.7rem;letter-spacing:.035em}
+  .t-chart .tc-item{display:block;margin:7px 0}
+  .t-chart .tc-item strong{display:block;margin-top:4px;font-size:.98rem}
+  .t-chart tfoot td{padding:12px 9px}
+  .t-chart tfoot strong{font-size:clamp(1.25rem,5.1vw,1.65rem);overflow-wrap:anywhere}
+  .tc-savings{gap:12px;padding:12px 10px}
+  .tc-savings>div{min-width:0}
+  .tc-savings small{font-size:.75rem}
+  .tc-savings strong{font-size:clamp(1.15rem,4.8vw,1.5rem)}
+  .quote-builder{padding:12px;margin-top:20px}
+  .quote-preview{padding:0;border:0;background:transparent}
+  .quote-email-field{max-width:none}
+  .quote-builder input[type=email]{max-width:none}
+  .quote-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .quote-actions>#quote-submit,.quote-actions>#quote-share{grid-column:1/-1}
+  .quote-actions .quote-button{width:100%}
+  .quote-qr{padding:12px;gap:12px}
+  .quote-qr-copy .quote-button{width:100%;margin:5px 0}
+  .quote-qr-code{width:min(230px,100%)}
+  .tc-terms{font-size:.8rem;line-height:1.55}
+  .customer-shell{width:calc(100% - 16px);padding:12px 0 28px}
+  .customer-quote{margin:0;padding:12px}
+  .customer-quote h1{font-size:clamp(1.65rem,6.5vw,2.1rem)}
+}
+@media screen and (max-width: 365px) {
+  .tool-shell .value-lab{padding:12px 9px}
+  .lab-controls>div:first-child{grid-column:auto}
+  .lab-controls,.quote-actions{grid-template-columns:minmax(0,1fr)}
+  .quote-builder{padding:10px}
+  .customer-quote{padding:10px}
+  .t-chart td,.t-chart th{padding:10px 7px}
+  .tc-savings{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  .lab-mobile-summary input[readonly],.lab-mobile-summary strong{font-size:1.3rem}
+}
+
+.mobile-jumps{display:none}
+@media screen and (max-width:700px){
+ .mobile-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:12px 4px 16px}
+ .mobile-jumps a{display:flex;align-items:center;justify-content:center;flex:1;min-height:44px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:4px;font-size:.85rem;font-weight:650;text-decoration:none;color:var(--navy);text-align:center}
+ #live-t-chart,#quote-heading{scroll-margin-top:12px}
+}
+
+</style></head><body><main class="tool-shell"><div class="tool-top"><div><h1>Household Sales Value Builder</h1><p>Consultative sales demonstration. Explore customer needs, compare costs and build a recommendation.</p></div><a href="index.html#value-lab">Return to portfolio</a></div><nav class="mobile-jumps" aria-label="Quick navigation"><a href="#live-t-chart">View comparison</a><a href="#quote-heading">Share estimate</a></nav><div class="value-lab reveal" id="value-lab">
   <div class="lab-head">
     <div><div class="eyebrow">Interactive sales demonstration</div><h3>More value. A smarter household bill.</h3><p>Start with mobile, compare the customer's existing provider, then use the available savings to build an internet and entertainment solution that actually fits their household.</p></div>
     <span class="lab-date">Pricing reviewed Dec. 31, 2026</span>
