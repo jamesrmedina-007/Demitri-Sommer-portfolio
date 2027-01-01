@@ -159,7 +159,7 @@
       <div id="quote-t-chart"></div><details class="tc-text-details"><summary>View plain-text estimate for email or messages</summary><pre class="quote-summary" id="quote-summary" aria-label="Customer estimate"></pre></details>
       <div class="quote-qr" id="quote-qr-panel" hidden>
  <div class="quote-qr-code" id="quote-qr-code"></div>
- <div class="quote-qr-copy"><h5>Scan to view this estimate</h5><p>Open your phone camera and scan the code, or send the link to someone. The link includes the package selections and monthly amounts, not the recipient's email. Anyone with the link can view the estimate.</p><button type="button" id="quote-copy-link" class="quote-button secondary">Copy estimate link</button> <a class="quote-button secondary" id="quote-open-link" href="https://demitrisommerportfolio.com/" target="_blank" rel="noopener">Open shared estimate</a></div>
+ <div class="quote-qr-copy"><h5>Scan to view this estimate</h5><p>Open your phone camera and scan the code, or send the link to someone. The link includes the package selections and monthly amounts, not the recipient's email. Anyone with the link can view the estimate.</p><button type="button" id="quote-copy-link" class="quote-button secondary">Copy estimate link</button> <a class="quote-button secondary" id="quote-open-link" href="https://demitrisommerportfolio.com/quote.html" target="_blank" rel="noopener">Open shared estimate</a></div>
  </div><div class="quote-email-field"><label for="quote-recipient">Recipient email (optional)</label><input type="email" id="quote-recipient" placeholder="customer@example.com" autocomplete="off"></div>
       <div class="quote-actions"><button type="button" class="quote-button" id="quote-share">Share estimate</button><button type="button" class="quote-button secondary" id="quote-email">Email estimate</button><button type="button" class="quote-button secondary" id="quote-copy">Copy estimate</button><button type="button" class="quote-button secondary" id="quote-print">Print / save PDF</button></div>
     </div>
@@ -1610,7 +1610,7 @@ function calculateLab(){
 }
 
 
-const QR_LINK_BASE='https://demitrisommerportfolio.com/#estimate=';
+const QR_LINK_BASE='https://demitrisommerportfolio.com/quote.html#estimate=';
 const QR_SELECT_IDS=['carrier','select-lines','plus-lines','internet-choice','tv-choice','voice-choice','security-choice','equipment-choice'];
 const QR_NUMBER_IDS=['mobile-quote','current-mobile','old-internet','old-tv','old-extra','new-internet','custom-tv','remain-stream','tablet-count','watch-count','voice-amount','extra-voice','security-amount','new-extra'];
 const QR_CHECK_IDS=['sports-addon','free-mobile'];
@@ -1694,7 +1694,7 @@ el('quote-print').addEventListener('click',()=>{
 window.addEventListener('afterprint',()=>document.body.classList.remove('print-quote'));
 lab.querySelectorAll('input,select').forEach(control=>{control.addEventListener('input',calculateLab);control.addEventListener('change',calculateLab);});
 el('lab-reset').addEventListener('click',()=>{invalidateEstimate();setText('quote-status','');lab.querySelectorAll('input').forEach(i=>{i.value=i.defaultValue;i.checked=i.defaultChecked;});lab.querySelectorAll('select').forEach(s=>{s.value=Array.from(s.options).find(o=>o.defaultSelected)?.value||s.options[0].value;});calculateLab();});
-calculateLab();loadSharedEstimate();
+calculateLab();if(location.hash.startsWith('#estimate='))location.replace('quote.html'+location.hash);
 if('IntersectionObserver' in window){const navObserver=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}})},{rootMargin:'-20% 0px -58% 0px'});document.querySelectorAll('main section[id],footer[id]').forEach(e=>navObserver.observe(e));
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('pending');observer.observe(e)}});}}
 })();
