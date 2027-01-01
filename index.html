@@ -27,7 +27,11 @@
 @media(max-width:700px){.lab-head{display:block}.lab-date{display:inline-block;margin-top:14px}.lab-controls,.house-grid,.lab-results{grid-template-columns:1fr}.lab-mobile-summary{grid-template-columns:1fr 1fr}.lab-mobile-summary>div{padding:12px}.lab-mobile-summary>div:nth-child(2){border-right:0}.lab-mobile-summary>div:last-child{grid-column:1/-1}.lab-mobile-summary strong,.lab-mobile-summary input[readonly]{font-size:1.55rem}.carrier-row{grid-template-columns:minmax(105px,1.35fr) minmax(35px,1fr) minmax(45px,.5fr);gap:7px;font-size:.72rem}.net-savings{border-left:0;border-top:1px solid #ffffff2e;padding:17px 0 0}.lab-results{padding:20px}.lab-bottom{flex-direction:column;gap:10px}.lab-field{padding:17px 0}.house-card{padding:15px}}
 
 .price-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;margin-top:14px}.price-controls[hidden]{display:none}.choice-help{margin:6px 0 14px!important;line-height:1.45}.extra-services,.rate-guide{margin-top:18px;border:1px solid var(--line);padding:16px;background:#fbfaf7}.extra-services summary,.rate-guide summary{cursor:pointer;font-weight:700;color:var(--navy)}.extras-grid{margin-top:16px}.subhead{margin-top:20px!important}.value-lab .checkprice{display:flex;gap:10px;align-items:center;margin:12px 0;line-height:1.35}.value-lab .checkprice input{width:18px;height:18px;min-height:0;flex:none;accent-color:var(--navy)}.promo-check{border:1px solid var(--line);padding:12px;background:#f5f2ea}.package-chart{margin-top:24px;border:1px solid var(--line);padding:20px}.package-chart h4{margin:0 0 5px}.package-chart .cc-fill{background:#b48b47}.rate-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.rate-group{border:1px solid var(--line);background:white;padding:15px;min-width:0}.rate-group h5{font-size:1rem;margin:0 0 8px}.rate-group dl{margin:0 0 10px}.rate-group dl div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #e6e1d9;font-size:.82rem}.rate-group dt{color:var(--muted)}.rate-group dd{margin:0;font-weight:700;white-space:nowrap}.value-lab input[readonly]{font-family:system-ui,sans-serif;font-size:.95rem;padding:7px 10px;background:#eeebe4;border:1px solid var(--line);min-height:40px}.lab-mobile-summary input[readonly]{border:none;background:none;font:400 1.9rem/1.2 var(--serif);padding:0}.value-lab input:disabled,.value-lab select:disabled{opacity:.6}.choice-help:empty{display:none}@media(max-width:700px){.price-controls,.rate-grid{grid-template-columns:1fr}.rate-group{padding:12px}.package-chart{padding:12px}.lab-mobile-summary input[readonly]{font-size:1.55rem}}
-.mobile-mix-summary{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f5f2ea;border:1px solid var(--line);padding:12px 15px;font-size:.8rem;color:var(--muted)}.mobile-mix-summary strong{color:var(--navy)}.mix-separator{padding:0 5px;color:var(--gold-dark)}.selected-mix{background:#f5f2ea;padding:9px 6px;border-left:3px solid #b48b47}.selected-mix .cc-fill{background:var(--navy)!important}@media(max-width:700px){.mobile-mix-summary{align-items:start;flex-direction:column;gap:5px}} </style>
+.mobile-mix-summary{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f5f2ea;border:1px solid var(--line);padding:12px 15px;font-size:.8rem;color:var(--muted)}.mobile-mix-summary strong{color:var(--navy)}.mix-separator{padding:0 5px;color:var(--gold-dark)}.selected-mix{background:#f5f2ea;padding:9px 6px;border-left:3px solid #b48b47}.selected-mix .cc-fill{background:var(--navy)!important}@media(max-width:700px){.mobile-mix-summary{align-items:start;flex-direction:column;gap:5px}} 
+.quote-builder{margin-top:28px;padding:24px;border:1px solid var(--line);background:#f8f6f0}.quote-builder h4{font:400 1.65rem/1.25 var(--serif);margin:0 0 8px}.quote-builder p{margin:8px 0 14px}.quote-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}.quote-button{appearance:none;border:1px solid var(--navy);background:var(--navy);color:white;border-radius:3px;padding:11px 16px;min-height:44px;font:600 .85rem/1.3 system-ui;cursor:pointer}.quote-button.secondary{background:white;color:var(--navy)}.quote-button:disabled{opacity:.5;cursor:not-allowed}.quote-preview{margin-top:18px;padding:18px;border:1px solid var(--line);background:white}.quote-preview[hidden]{display:none}.quote-summary{font:inherit;font-size:.88rem;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:0;color:var(--ink)}.quote-email-field{max-width:420px;margin-top:18px}.quote-status{font-size:.84rem;color:var(--muted);min-height:1.3em}.quote-print-sheet{display:none}.quote-builder input[type=email]{max-width:420px}.quote-builder .quote-status:empty{display:none}
+@media(max-width:600px){.quote-builder{padding:16px}.quote-preview{padding:12px}.quote-actions .quote-button{flex:1 1 140px}}
+@media print{body.print-quote>*{display:none!important}body.print-quote>.quote-print-sheet{display:block!important;padding:0;color:#18283a;font-size:11pt}body.print-quote .quote-print-sheet h1{font:24pt Georgia,serif;margin:0 0 10pt;border-bottom:2px solid #785a28;padding-bottom:8pt}body.print-quote .quote-print-sheet pre{font:10pt/1.4 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}body.print-quote{background:white!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -119,6 +123,18 @@
     <div class="net-savings"><span id="net-label">Household savings / month</span><strong id="net-month">$20.00</strong><span id="net-year">$240.00 per year</span><span id="net-percent">11.1% lower monthly cost</span></div>
   </div>
   <div class="package-chart"><h4>Proposed package cost breakdown</h4><p class="small">Monthly service costs used in the estimate. The chart updates with every selection.</p><div class="carrier-chart" id="package-breakdown"><div class="carrier-row" data-cost="internet"><span>Internet</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:100.0%"></div></div><strong>$60</strong></div><div class="carrier-row" data-cost="phones"><span>Mobile phone service</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:100%"></div></div><strong>$75</strong></div><div class="carrier-row" data-cost="devices"><span>Tablets and watches</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:0.0%"></div></div><strong>$0</strong></div><div class="carrier-row" data-cost="tv"><span>TV and streaming package</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:41.666666666666664%"></div></div><strong>$25</strong></div><div class="carrier-row" data-cost="retained"><span>Other streaming</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:0.0%"></div></div><strong>$0</strong></div><div class="carrier-row" data-cost="voice"><span>Home phone</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:0.0%"></div></div><strong>$0</strong></div><div class="carrier-row" data-cost="security"><span>Security and equipment</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:0.0%"></div></div><strong>$0</strong></div><div class="carrier-row" data-cost="extras"><span>Other recurring charges and add-ons</span><div class="cc-track" aria-hidden="true"><div class="cc-fill" style="width:0.0%"></div></div><strong>$0</strong></div></div><p class="small" id="promo-result">No first-year mobile credit selected.</p></div>
+
+  <section class="quote-builder" aria-labelledby="quote-heading">
+    <h4 id="quote-heading">Share this customer estimate</h4>
+    <p class="small">Review the package, then submit to create a shareable estimate. Send it by email, text or your device’s share menu, or save it as a PDF. No order is placed.</p>
+    <div class="quote-actions"><button type="button" class="quote-button" id="quote-submit">Submit &amp; create estimate</button></div>
+    <div class="quote-preview" id="quote-preview" hidden>
+      <pre class="quote-summary" id="quote-summary" aria-label="Customer estimate"></pre>
+      <div class="quote-email-field"><label for="quote-recipient">Recipient email (optional)</label><input type="email" id="quote-recipient" placeholder="customer@example.com" autocomplete="off"></div>
+      <div class="quote-actions"><button type="button" class="quote-button" id="quote-share">Share estimate</button><button type="button" class="quote-button secondary" id="quote-email">Email estimate</button><button type="button" class="quote-button secondary" id="quote-copy">Copy estimate</button><button type="button" class="quote-button secondary" id="quote-print">Print / save PDF</button></div>
+    </div>
+    <p id="quote-status" class="quote-status" role="status" aria-live="polite"></p>
+  </section>
   <details class="rate-guide"><summary>View published Xfinity price guide</summary><p class="small">Monthly advertised rates reviewed Dec. 31, 2026. Promotional, eligibility-only, standard and quote-required options are labeled separately. Published prices are not guaranteed at every address.</p><div class="rate-grid"><section class="rate-group"><h5>Internet</h5><dl><div><dt>300 Mbps, 5-year price guarantee</dt><dd>$45</dd></div><div><dt>500 Mbps, 5-year price guarantee</dt><dd>$50</dd></div><div><dt>1 Gig, 5-year price guarantee</dt><dd>$60</dd></div><div><dt>300 Mbps, 12-month offer</dt><dd>$40</dd></div><div><dt>500 Mbps, 12-month advertised offer</dt><dd>$45</dd></div><div><dt>500 Mbps, 12-month alternate offer</dt><dd>$50</dd></div><div><dt>1 Gig, 12-month advertised offer</dt><dd>$50</dd></div><div><dt>1 Gig, 12-month alternate offer</dt><dd>$60</dd></div><div><dt>1.2 Gig, 12-month advertised offer</dt><dd>$80</dd></div><div><dt>1.2 Gig, 12-month alternate offer</dt><dd>$90</dd></div><div><dt>1.2 Gig</dt><dd>Quote</dd></div><div><dt>2 Gig</dt><dd>Quote</dd></div><div><dt>Up to 10 Gig</dt><dd>Quote</dd></div><div><dt>Internet Essentials, 75 Mbps</dt><dd>$14.95</dd></div><div><dt>Internet Essentials Plus, 100 Mbps</dt><dd>$29.95</dd></div></dl><a class="small" href="https://www.xfinity.com/learn/deals/internet" target="_blank" rel="noopener">Provider pricing</a></section><section class="rate-group"><h5>Mobile</h5><dl><div><dt>Mobile Select, per phone line</dt><dd>$30</dd></div><div><dt>Mobile Plus, per phone line</dt><dd>$45</dd></div><div><dt>Tablet Unlimited, per line</dt><dd>$20</dd></div><div><dt>Smartwatch, per line</dt><dd>$10</dd></div><div><dt>Tablet/watch service cap</dt><dd>$35</dd></div></dl><a class="small" href="https://www.xfinity.com/support/articles/how-does-unlimited-data-work" target="_blank" rel="noopener">Provider pricing</a></section><section class="rate-group"><h5>TV &amp; streaming</h5><dl><div><dt>NOW TV</dt><dd>$25</dd></div><div><dt>NOW TV Latino</dt><dd>$17</dd></div><div><dt>StreamSaver: Peacock, Netflix, Apple TV</dt><dd>$18</dd></div><div><dt>StreamSaver: Peacock, Netflix, HBO Max</dt><dd>$22</dd></div><div><dt>StreamSaver: Peacock, Netflix, Disney+ / Hulu</dt><dd>$22</dd></div><div><dt>StreamSaver: Peacock, Netflix, Disney+ / Hulu, HBO Max</dt><dd>$30</dd></div><div><dt>StreamSaver: Peacock, Netflix, Apple TV, Disney+ / Hulu, HBO Max</dt><dd>$35</dd></div><div><dt>NOW StreamSaver, starting offer</dt><dd>From $35</dd></div><div><dt>NOW StreamSaver, advertised bundle</dt><dd>$40</dd></div><div><dt>Sports &amp; News TV</dt><dd>$95</dd></div><div><dt>TV Plus</dt><dd>$111</dd></div><div><dt>TV Premium</dt><dd>$141</dd></div></dl><a class="small" href="https://www.xfinity.com/learn/digital-cable-tv/streaming-services" target="_blank" rel="noopener">Provider pricing</a></section><section class="rate-group"><h5>Home phone &amp; security</h5><dl><div><dt>Voice Premier, published standalone rate</dt><dd>$40</dd></div><div><dt>Shield Select</dt><dd>$15</dd></div><div><dt>Xfinity Home Professional Protection</dt><dd>$55</dd></div><div><dt>Base Home System, 24 months</dt><dd>$15</dd></div><div><dt>Complete Home System, 24 months</dt><dd>$20</dd></div><div><dt>Ultimate Home System, 24 months</dt><dd>$25</dd></div></dl><a class="small" href="https://www.xfinity.com/learn/home-solutions/home-security" target="_blank" rel="noopener">Provider pricing</a></section></div><p class="small">For the exact package and billing conditions, use the linked official sources below. No unverified prices are substituted for address-specific quotes.</p></details>
   <div class="lab-bottom"><p class="small">Illustrative, non-binding comparison based on stated inputs. Base service prices exclude taxes, fees, device financing, activation, equipment, cancellation balances and time-limited promotions except the optional modeled first-year credit. Enter applicable recurring charges in the fields. Annual amounts annualize the displayed monthly estimate. First-year mobile credit estimates are separate; later internet price changes and equipment terms must be reviewed. Xfinity Internet is required for the modeled mobile prices. Plans and pricing are not necessarily equivalent; check coverage, hotspot, data, device and entertainment needs before recommending a switch.</p><button type="button" class="lab-reset" id="lab-reset">Reset scenario</button></div>
   <details class="lab-sources"><summary>Published plan pricing and conditions</summary><ul><li><a href="https://www.xfinity.com/support/articles/how-does-unlimited-data-work" target="_blank" rel="noopener">Xfinity Mobile Select and Mobile Plus pricing</a></li><li><a href="https://www.xfinity.com/learn/deals/internet" target="_blank" rel="noopener">Internet offers and price-guarantee terms</a></li><li><a href="https://www.xfinity.com/learn/internet-service?msockid=29ca37256ef66ba0352c211e6f786a01" target="_blank" rel="noopener">12-month internet promotional pricing, including 1 Gig at $50</a></li><li><a href="https://www.xfinity.com/learn/deals/internet" target="_blank" rel="noopener">Alternate published internet offers, including 1 Gig at $60 for 12 months</a></li><li><a href="https://www.xfinity.com/gig" target="_blank" rel="noopener">Higher-speed internet availability</a></li><li><a href="https://www.xfinity.com/learn/internet-service/internet-essentials" target="_blank" rel="noopener">Internet Essentials pricing</a></li><li><a href="https://www.xfinity.com/compare/xfinity-vs-verizon" target="_blank" rel="noopener">First-year Mobile Select credit terms</a></li><li><a href="https://www.xfinity.com/learn/digital-cable-tv/x1" target="_blank" rel="noopener">Xfinity TV package pricing</a></li><li><a href="https://www.xfinity.com/learn/digital-cable-tv/streaming-services" target="_blank" rel="noopener">StreamStore bundles and NOW StreamSaver</a></li><li><a href="https://www.xfinity.com/hub/tv-video/streaming-bundles" target="_blank" rel="noopener">StreamSaver $18 bundle</a></li><li><a href="https://www.xfinity.com/learn/digital-cable-tv/latino" target="_blank" rel="noopener">NOW TV Latino and NOW StreamSaver offer</a></li><li><a href="https://www.xfinity.com/learn/digital-cable-tv/sports/more-sports-entertainment-package" target="_blank" rel="noopener">More Sports &amp; Entertainment</a></li><li><a href="https://www.xfinity.com/learn/home-phone-services/international-calling" target="_blank" rel="noopener">Voice Premier</a></li><li><a href="https://assets.xfinity.com/assets/dotcom/learn/Files/FEDCM-MIG/Batch-3/PDF/pages/Corporate/About/PhoneTermsOfService/ComcastDigitalVoice/CDVRStatePricing/Colorado/CO_pricing_list.pdf" target="_blank" rel="noopener">Colorado Voice rate list</a></li><li><a href="https://www.xfinity.com/learn/home-solutions/shield-select" target="_blank" rel="noopener">Shield Select</a></li><li><a href="https://www.xfinity.com/learn/home-solutions/home-security" target="_blank" rel="noopener">Professional Protection</a></li><li><a href="https://www.xfinity.com/learn/home-solutions/devices" target="_blank" rel="noopener">Security equipment financing</a></li><li><a href="https://www.xfinity.com/support/articles/now-tv-overview" target="_blank" rel="noopener">Xfinity NOW TV pricing and eligibility</a></li><li><a href="https://www.verizon.com/support/verizon-simplicity-faqs/" target="_blank" rel="noopener">Verizon Simplicity pricing and discounts</a></li><li><a href="https://www.att.com/plans/wireless/" target="_blank" rel="noopener">AT&amp;T Value and Extra 2.0 line pricing</a></li><li><a href="https://www.t-mobile.com/cell-phone-plans" target="_blank" rel="noopener">T-Mobile T-Mix Standard broadband labels and AutoPay terms</a></li></ul><p class="small">Pricing snapshot reviewed December 31, 2026. This educational demonstration does not represent an official provider quote or an endorsement of every plan.</p></details>
@@ -137,6 +153,7 @@
 </div></section>
 </main>
 <footer class="dark section" id="contact"><div class="wrap"><div class="contact-grid"><div><div class="eyebrow">Denver, Colorado</div><h2>Let’s connect.</h2><p class="intro">Sales, account growth and leadership opportunities.</p></div><div class="actions"><a class="btn" href="mailto:visionary710s@gmail.com">Contact by email</a><a class="btn ghost" href="resume.pdf" download>Résumé PDF</a><a class="btn ghost" href="resume.docx" download>Word résumé</a></div></div><div class="footer-bottom"><span>© 2026 Jack Demitri Sommer · Personal professional portfolio</span><a class="footlink" href="#home">Back to top ↑</a></div></div></footer>
+<section class="quote-print-sheet" aria-hidden="true"><h1>Customer package estimate</h1><pre id="quote-print-text"></pre></section>
 <script>
 (function(){
 'use strict';
@@ -152,6 +169,7 @@ const el=id=>document.getElementById(id),lab=el('value-lab'),selectLines=el('sel
 const currency=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}),money=v=>currency.format(v),cents=v=>Math.round(v*100)/100;
 const rates={verizon:n=>45*n,attExtra:n=>n<=6?[70,60,50,40,40,40][n-1]*n:NaN,attValue:n=>n<=6?[50,45,35,30,30,30][n-1]*n:NaN,tmobile:n=>n<=6?[65,105,130,155,180,205][n-1]-10*n:NaN};
 let previousMobileQuoteKey=null;
+let currentEstimate=null,submittedEstimate=null;
 const conditions={verizon:'Verizon Simplicity, eligible Auto Pay and paper-free billing, no switch credit.',attExtra:'AT&T Extra 2.0, eligible AutoPay, paperless billing and BYOD credits.',attValue:'AT&T Value 2.0, eligible AutoPay, paperless billing and BYOD credits.',tmobile:'T-Mobile T-Mix Standard, label price less eligible $10/line AutoPay.',custom:'Enter actual total monthly phone service cost for the selected lines.'};
 function syncPrice(kind,choiceId,amountId,noteId){
  const key=el(choiceId).value,record=catalog[kind][key],amount=el(amountId);
@@ -164,6 +182,7 @@ function val(id){return el(id).valueAsNumber}
 function count(id,max){const x=el(id);return validInput(id)&&Number.isInteger(x.valueAsNumber)&&x.valueAsNumber<=max?x.valueAsNumber:NaN}
 function setText(id,t){el(id).textContent=t}
 function calculateLab(){
+ currentEstimate=null;
  const select=Number(selectLines.value),plus=Number(plusLines.value),n=select+plus,selected=carrier.value;
  Array.from(selectLines.options).forEach(o=>o.disabled=Number(o.value)+plus>10||Number(o.value)+plus<1);
  Array.from(plusLines.options).forEach(o=>o.disabled=Number(o.value)+select>10||Number(o.value)+select<1);
@@ -205,7 +224,7 @@ function calculateLab(){
  const valid=ids.every(validInput)&&Object.values(costs).every(v=>Number.isFinite(v)&&v>=0);
  const breakdownMax=Math.max(1,...Object.values(costs).filter(Number.isFinite));
  lab.querySelectorAll('[data-cost]').forEach(row=>{let v=costs[row.dataset.cost];row.querySelector('strong').textContent=Number.isFinite(v)?money(v):'Quote';row.querySelector('.cc-fill').style.width=Number.isFinite(v)?100*v/breakdownMax+'%':'0%';});
- if(!valid){setText('result-title','Complete the household comparison.');setText('value-message','Enter required account quotes and valid nonnegative monthly amounts. Connected devices: up to 10 total.');for(const id of ['before-total','after-total','net-month'])setText(id,'Pending');setText('net-label','Household comparison');setText('net-year','');setText('net-percent','');setText('promo-result','Complete all required quotes to calculate the promotion.');el('before-bar').style.width='0%';el('after-bar').style.width='0%';return;}
+ if(!valid){setText('result-title','Complete the household comparison.');setText('value-message','Enter required account quotes and valid nonnegative monthly amounts. Connected devices: up to 10 total.');for(const id of ['before-total','after-total','net-month'])setText(id,'Pending');setText('net-label','Household comparison');setText('net-year','');setText('net-percent','');setText('promo-result','Complete all required quotes to calculate the promotion.');el('before-bar').style.width='0%';el('after-bar').style.width='0%';invalidateEstimate();return;}
  const before=cents(current+val('old-internet')+val('old-tv')+val('old-extra')),after=cents(Object.values(costs).reduce((a,b)=>a+b,0)),delta=cents(before-after),mobileDelta=cents(current-newMobile),tvDelta=cents(costs.tv+costs.retained-val('old-tv')),extraProduct=tvDelta>0||costs.voice+costs.security+costs.devices>0;
  setText('before-total',money(before));setText('after-total',money(after));
  const barMax=Math.max(before,after,1);el('before-bar').style.width=100*before/barMax+'%';el('after-bar').style.width=100*after/barMax+'%';
@@ -219,9 +238,90 @@ function calculateLab(){
  setText('value-message',msg);
  if(promoCredit){const promoAfter=cents(after-promoCredit),promoSavings=cents(before-promoAfter);setText('promo-result','Optional eligible credit: first 12 months '+money(promoAfter)+'/mo ('+money(Math.abs(promoSavings))+(promoSavings>=0?' monthly savings':' extra monthly cost')+'); then '+money(after)+'/mo at modeled rates, before any internet offer expiration. First-year estimated '+(promoSavings>=0?'savings ':'extra cost ')+money(Math.abs(promoSavings)*12)+'.');}
  else setText('promo-result','No first-year mobile credit selected. Household total uses the stated service rates, excluding optional credit.');
+ const selectedCarrier=selected==='custom'?'Customer-provided mobile bill':carrier.options[carrier.selectedIndex].textContent.trim();
+ const rows=[
+  [catalog.internet[internetKey].label,costs.internet],
+  [n+' mobile phone line'+(n===1?'':'s')+' ('+select+' Select, '+plus+' Plus)',costs.phones],
+  ...(tablet+watch>0?[[tablet+' tablet(s) and '+watch+' watch(es)',costs.devices]]:[]),
+  [catalog.tv[tvKey].label,costs.tv],
+  ...(costs.retained>0?[['Retained streaming subscriptions',costs.retained]]:[]),
+  ...(voiceKey!=='none'?[[catalog.voice[voiceKey].label+(val('extra-voice')>0?' + '+val('extra-voice')+' additional line(s)':''),costs.voice]]:[]),
+  ...(securityKey!=='none'?[[catalog.security[securityKey].label+(eq.value!=='none'?' + '+catalog.equipment[eq.value].label:''),costs.security]]:[]),
+  ...(costs.extras>0?[['Other recurring charges and add-ons'+(sports.checked?' (includes More Sports & Entertainment)':''),costs.extras]]:[])
+ ];
+ const summary=[
+ 'PERSONALIZED CUSTOMER ESTIMATE',
+ 'Prepared '+new Intl.DateTimeFormat('en-US',{dateStyle:'medium'}).format(new Date()),
+ 'Prepared using Jack Demitri Sommer’s sales portfolio.',
+ '',
+ 'CURRENT MONTHLY HOUSEHOLD',
+ 'Mobile: '+selectedCarrier+' | '+money(current),
+ 'Internet: '+money(val('old-internet')),
+ 'TV & streaming: '+money(val('old-tv')),
+ 'Other recurring charges: '+money(val('old-extra')),
+ 'Current total: '+money(before)+'/mo',
+ '',
+ 'PROPOSED XFINITY PACKAGE',
+ ...rows.map(([label,amount])=>label+': '+money(amount)+'/mo'),
+ 'Proposed total: '+money(after)+'/mo',
+ '',
+ 'ESTIMATED VALUE',
+ el('mobile-label').textContent+': '+el('mobile-diff').textContent,
+ el('net-label').textContent+': '+el('net-month').textContent,
+ 'Annualized comparison: '+el('net-year').textContent,
+ el('net-percent').textContent,
+ ...(promoCredit?['',el('promo-result').textContent]:[]),
+ '',
+ 'Pricing and eligibility: '+internet.note,
+ catalog.tv[tvKey].note,
+ el('carrier-conditions').textContent,
+ 'Illustrative estimate only, not an official Xfinity quote, contract or order. Confirm availability, eligibility, plan terms, taxes, fees, equipment, device financing and any expiration of promotional or installment pricing. Annualized totals assume the modeled monthly rates continue.',
+ 'demitrisommerportfolio.com'
+ ].join('\n');
+ currentEstimate=summary;
+ if(submittedEstimate!==null&&submittedEstimate!==summary)invalidateEstimate();
+
 }
+
+function invalidateEstimate(){
+ if(submittedEstimate===null)return;
+ submittedEstimate=null;el('quote-preview').hidden=true;setText('quote-status','The scenario has changed. Submit again to create an updated estimate.');
+}
+function submitEstimate(){
+ calculateLab();
+ if(!currentEstimate){setText('quote-status','Complete all required billing amounts and quotes before submitting.');return;}
+ submittedEstimate=currentEstimate;
+ setText('quote-summary',submittedEstimate);el('quote-preview').hidden=false;
+ setText('quote-status','Estimate ready. Choose how you would like to share it.');
+}
+function copyFallback(text){
+ const field=document.createElement('textarea');field.value=text;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();let ok=false;try{ok=document.execCommand('copy')}catch{}field.remove();return ok;
+}
+async function copyEstimate(){
+ if(!submittedEstimate)return;
+ try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(submittedEstimate);else if(!copyFallback(submittedEstimate))throw Error('copy');setText('quote-status','Estimate copied. Paste it into a text message or email.');}
+ catch{if(copyFallback(submittedEstimate))setText('quote-status','Estimate copied. Paste it into a text message or email.');else setText('quote-status','Copy is unavailable in this browser. Select the estimate text and copy it manually.');}
+}
+el('quote-submit').addEventListener('click',submitEstimate);
+el('quote-share').addEventListener('click',async()=>{
+ if(!submittedEstimate)return;
+ if(navigator.share){try{await navigator.share({title:'Customer package estimate',text:submittedEstimate});setText('quote-status','Share menu completed.');}catch(e){if(e.name!=='AbortError')await copyEstimate();}}
+ else await copyEstimate();
+});
+el('quote-copy').addEventListener('click',copyEstimate);
+el('quote-email').addEventListener('click',()=>{
+ if(!submittedEstimate)return;const recipient=el('quote-recipient');
+ if(!recipient.reportValidity())return;
+ const address=recipient.value.trim();
+ window.location.href='mailto:'+encodeURIComponent(address)+'?subject='+encodeURIComponent('Your estimated Xfinity package')+'&body='+encodeURIComponent(submittedEstimate);
+ setText('quote-status','Your email app should open with the estimate. Review it and send when ready.');
+});
+el('quote-print').addEventListener('click',()=>{
+ if(!submittedEstimate)return;setText('quote-print-text',submittedEstimate);document.body.classList.add('print-quote');window.print();
+});
+window.addEventListener('afterprint',()=>document.body.classList.remove('print-quote'));
 lab.querySelectorAll('input,select').forEach(control=>{control.addEventListener('input',calculateLab);control.addEventListener('change',calculateLab);});
-el('lab-reset').addEventListener('click',()=>{lab.querySelectorAll('input').forEach(i=>{i.value=i.defaultValue;i.checked=i.defaultChecked;});lab.querySelectorAll('select').forEach(s=>{s.value=Array.from(s.options).find(o=>o.defaultSelected)?.value||s.options[0].value;});calculateLab();});
+el('lab-reset').addEventListener('click',()=>{invalidateEstimate();setText('quote-status','');lab.querySelectorAll('input').forEach(i=>{i.value=i.defaultValue;i.checked=i.defaultChecked;});lab.querySelectorAll('select').forEach(s=>{s.value=Array.from(s.options).find(o=>o.defaultSelected)?.value||s.options[0].value;});calculateLab();});
 calculateLab();
 if('IntersectionObserver' in window){const navObserver=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}})},{rootMargin:'-20% 0px -58% 0px'});document.querySelectorAll('main section[id],footer[id]').forEach(e=>navObserver.observe(e));
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('pending');observer.observe(e)}});}}
