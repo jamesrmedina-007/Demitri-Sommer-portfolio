@@ -107,6 +107,32 @@
   .sales-case{padding:12px}
 }
 
+
+/* Awards collection: original photography, cropped at display time only. */
+#awards .award-grid{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
+#awards .award-image{margin:0;padding:7px;border:1px solid #d1cabb;background:#e3ded2}
+#awards .award-image img{width:100%;height:auto;filter:brightness(1.06) contrast(1.12) saturate(.88)}
+#awards .award-image a{display:block;overflow:hidden}
+#awards .award-image a:focus-visible{outline:3px solid #142d48;outline-offset:3px}
+#awards .award-overview img{aspect-ratio:3.15;object-fit:cover;object-position:center bottom}
+#awards .award-detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#awards .award-detail-gallery img{aspect-ratio:1.82;object-fit:cover;object-position:center bottom}
+#awards .award-image figcaption{padding:8px 4px 3px;line-height:1.5}
+#awards .award-overview figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#awards .award-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+#awards .award-list li{padding:13px 0;border-top:1px solid #d4cbb9;border-bottom:0}
+#awards .award-list li:first-child{padding-top:13px}
+@media(max-width:700px){
+#awards .award-detail-gallery{grid-template-columns:1fr;gap:14px}
+#awards .award-overview img{aspect-ratio:2.65}
+#awards .award-list{grid-template-columns:1fr;gap:0}
+#awards .award-grid{gap:20px}
+}
+
+/* Keep the panoramic studio artwork intact at every size. */
+#awards .award-overview img{aspect-ratio:auto;object-fit:contain;filter:none;height:auto}
+#awards .award-overview figcaption a{display:inline;text-decoration:underline;text-underline-offset:3px}
+#awards .award-note{margin:0;padding:3px 4px 7px;font-size:.75rem;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -140,9 +166,21 @@
 <div class="attach reveal"><div class="metric"><strong>32%</strong><span>NEXT conversion</span></div><div class="metric"><strong>45.9%</strong><span>Gigabit-plus internet sales</span></div><div class="metric"><strong>45.5%</strong><span>Mobile Premium Plus attach rate</span></div></div><p class="small" style="margin-top:14px">Product performance, attachment rates, regional rank and NPS reflect reported 2026 year-to-date results. Other figures are reported performance metrics; periods are not specified.</p>
 </div></section>
 <section class="section awards" id="awards"><div class="wrap">
-<div class="eyebrow">Recognition</div><h2>Excellence, earned.</h2><p class="intro">Four Comcast Elite Awards: three in retail and one in loyalty. Recognition across sales, customer experience and sustained performance.</p>
-<div class="award-grid reveal"><figure class="award-image"><a href="awards.jpg" target="_blank" rel="noopener" aria-label="View enhanced awards photograph at full size"><img src="awards.jpg" alt="Enhanced photograph of Demitri Sommer’s Comcast Elite and Mountain West sales awards" width="1774" height="887" loading="lazy"></a><figcaption>Studio-enhanced photograph of Demitri’s award collection.</figcaption></figure>
-<ul class="award-list"><li><strong>Four-time Comcast Elite Winner</strong><span>Three retail awards · One loyalty award</span></li><li><strong>#1 Video Sales</strong><span>Mountain West Region · 2025</span></li><li><strong>Top Representative, Aurora</strong><span>Q2, Q3 and Q4 · 2025</span></li><li><strong>Top NPS, Central-Kunz</strong><span>Q3 · 2022</span></li><li><strong>Elite Growth, Xfinity Loyalty</strong><span>Center of Excellence · 2018</span></li></ul></div>
+<div class="eyebrow">Recognition</div><h2>Excellence, earned.</h2><p class="intro">Four Comcast Elite Awards: Xfinity Loyalty in 2018 and Xfinity Retail in 2023, 2024 and 2025. Recognition across sales, customer experience and sustained performance.</p>
+
+<div class="award-grid reveal">
+  <figure class="award-image award-overview">
+    <a href="awards-enhanced.png" target="_blank" rel="noopener" aria-label="Open award collection illustration at full size"><img src="awards-enhanced.png" alt="Illustration of Demitri Sommer’s award collection, with four Elite trophies and two separate 2022 awards on the left" width="2172" height="724" loading="lazy"></a>
+    <figcaption><span>Comcast Elite and Mountain West recognition</span><span><a href="awards.jpg" target="_blank" rel="noopener">View original collection photograph</a></span></figcaption>
+    <p class="award-note">See the original award photographs below for inscriptions.</p>
+  </figure>
+  <div class="award-detail-gallery">
+    <figure class="award-image"><a href="awards-left.jpg" target="_blank" rel="noopener" aria-label="Open left side award photograph"><img src="awards-left.jpg" alt="Close-up of Elite, customer experience and Mountain West awards on the left of the display" width="1536" height="864" loading="lazy"></a><figcaption>Customer experience &amp; early retail recognition</figcaption></figure>
+    <figure class="award-image"><a href="awards-center.jpg" target="_blank" rel="noopener" aria-label="Open center award photograph"><img src="awards-center.jpg" alt="Close-up of the central Elite crystal awards and Mountain West Top Representative trophies" width="1536" height="864" loading="lazy"></a><figcaption>Elite &amp; Mountain West recognition</figcaption></figure>
+    <figure class="award-image"><a href="awards-right.jpg" target="_blank" rel="noopener" aria-label="Open right side award photograph"><img src="awards-right.jpg" alt="Close-up of the 2025 video sales, Elite and Aurora Top Representative awards" width="1536" height="864" loading="lazy"></a><figcaption>2025 sales &amp; Aurora recognition</figcaption></figure>
+  </div>
+  <ul class="award-list"><li><strong>Four-time Comcast Elite Winner</strong><span>Retail: 2023, 2024, 2025 · Loyalty: 2018</span></li><li><strong>#1 Video Sales in 2025</strong><span>Mountain West Region · Xfinity</span></li><li><strong>Top Representative, Aurora</strong><span>Q1, Q2, Q3 and Q4 · 2025</span></li><li><strong>Top NPS, Central-Kunz</strong><span>Q3 · 2022</span></li><li><strong>Elite Growth, Xfinity Loyalty</strong><span>Center of Excellence · 2018</span></li></ul>
+</div>
 </div></section>
 <section class="section signature" id="approach"><div class="wrap">
 <div class="eyebrow">My sales philosophy</div><h2>The customer-first sales method.</h2><p class="intro">Sell the solution, not just the product. My approach starts with understanding the entire household and finding services that offer the right value at the right price.</p>
